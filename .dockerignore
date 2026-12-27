@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+memo
+.env*
+!.env.example
+Dockerfile.dev
+compose.yaml
+.devcontainer
